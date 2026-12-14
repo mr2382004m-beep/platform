@@ -1373,7 +1373,7 @@ function showResult() {
   window.scrollTo(0, 0);
 }
 
-showHome();
+try{ showHome(); }catch(e){ alert("الغلطة: " + e.message); }
 </script>
 </body>
 </html>
